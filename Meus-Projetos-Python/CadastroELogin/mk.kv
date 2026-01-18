@@ -1,0 +1,110 @@
+<LoginWindow>:
+    email: email
+    password: password
+
+    FloatLayout:
+        Label:
+            text: "LOGIN"
+            font_size: 40
+            pos_hint: {"center_x": 0.5, "top": 1}
+
+        TextInput:
+            id: email
+            hint_text: "Email"
+            size_hint: 0.7, 0.12
+            pos_hint: {"center_x": 0.5, "center_y": 0.6}
+            multiline: False
+
+        TextInput:
+            id: password
+            hint_text: "Senha"
+            password: True
+            size_hint: 0.7, 0.12
+            pos_hint: {"center_x": 0.5, "center_y": 0.45}
+            multiline: False
+
+        Button:
+            text: "Entrar"
+            size_hint: 0.5, 0.12
+            pos_hint: {"center_x": 0.5, "center_y": 0.28}
+            on_release: root.loginBtn()
+
+        Button:
+            text: "Não tem conta? Criar"
+            size_hint: 0.5, 0.12
+            pos_hint: {"center_x": 0.5, "center_y": 0.13}
+            on_release: root.go_to_create()
+
+
+<CreateAccountWindow>:
+    namee: namee
+    email: email
+    password: password
+
+    FloatLayout:
+        Label:
+            text: "CRIAR CONTA"
+            font_size: 36
+            pos_hint: {"center_x": 0.5, "top": 1}
+
+        TextInput:
+            id: namee
+            hint_text: "Nome"
+            size_hint: 0.7, 0.12
+            pos_hint: {"center_x": 0.5, "center_y": 0.65}
+            multiline: False
+
+        TextInput:
+            id: email
+            hint_text: "Email"
+            size_hint: 0.7, 0.12
+            pos_hint: {"center_x": 0.5, "center_y": 0.5}
+            multiline: False
+
+        TextInput:
+            id: password
+            hint_text: "Senha"
+            password: True
+            size_hint: 0.7, 0.12
+            pos_hint: {"center_x": 0.5, "center_y": 0.35}
+            multiline: False
+
+        Button:
+            text: "Cadastrar"
+            size_hint: 0.5, 0.12
+            pos_hint: {"center_x": 0.5, "center_y": 0.18}
+            on_release: root.submit()
+
+        Button:
+            text: "Já tenho conta"
+            size_hint: 0.5, 0.1
+            pos_hint: {"center_x": 0.5, "center_y": 0.05}
+            on_release: root.back_to_login()
+
+
+<MainWindow>:
+    name_label: name_label
+    email_label: email_label
+    created_label: created_label
+
+    FloatLayout:
+        Label:
+            id: name_label
+            pos_hint: {"center_x": 0.5, "center_y": 0.65}
+            font_size: 22
+
+        Label:
+            id: email_label
+            pos_hint: {"center_x": 0.5, "center_y": 0.5}
+            font_size: 22
+
+        Label:
+            id: created_label
+            pos_hint: {"center_x": 0.5, "center_y": 0.35}
+            font_size: 20
+
+        Button:
+            text: "Sair"
+            size_hint: 0.5, 0.15
+            pos_hint: {"center_x": 0.5, "center_y": 0.15}
+            on_release: root.logout()
