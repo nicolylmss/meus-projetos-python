@@ -1,7 +1,7 @@
 class Main:
     pass
 
-from Cliente import Cliente
+from Saque.Cliente import Cliente
 
 from Conta import Conta
 
